@@ -1,18 +1,54 @@
-<!-- index.html -->
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mi página web</title>
     <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
     <h1>Materias de IDGS</h1>
-    <table>
-        <tr><th>Materia</th><th>Docente</th></tr>
-        <tr><td>Arquitectura de software</td><td>Mtro. X</td></tr>
-        <tr><td>Administración del tiempo</td><td>Mtra. Y</td></tr>
+
+    <table border="1" cellpadding="10">
+        <thead>
+            <tr>
+                <th>Materia</th>
+                <th>Docente</th>
+                <th>Turno</th>
+                <th>Horario</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Arquitectura de Software</td>
+                <td>Mtro. Luis Hernández</td>
+                <td>Matutino</td>
+                <td>8:00 - 9:30</td>
+            </tr>
+            <tr>
+                <td>Administración del Tiempo</td>
+                <td>Mtra. Karla Pérez</td>
+                <td>Matutino</td>
+                <td>9:30 - 11:00</td>
+            </tr>
+            <tr>
+                <td>Base de Datos</td>
+                <td>Ing. Adrián Ramos</td>
+                <td>Matutino</td>
+                <td>11:30 - 1:00</td>
+            </tr>
+            <tr>
+                <td>Programación Móvil</td>
+                <td>Mtra. Daniela López</td>
+                <td>Matutino</td>
+                <td>1:00 - 2:30</td>
+            </tr>
+
+        </tbody>
     </table>
+
+    <img src="imagen.jpg" alt="Logo UTSC" width="200">
+
     <script src="app.js"></script>
 </body>
 </html>
